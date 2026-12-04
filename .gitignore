@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# local tool state and personal settings
+.claude/settings.local.json
+.claude-flow/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# build output (scripts/build.sh)
+build/
